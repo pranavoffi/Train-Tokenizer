@@ -121,7 +121,3 @@ Ideas for extending this — subword evaluation on downstream tasks, additional 
 ## 👤 Author
 
 **Pranav** — [@pranavoffi](https://github.com/pranavoffi)
-
-## 📄 License
-
-The code in this repository is provided as-is; add a `LICENSE` file (e.g. MIT) if you'd like to specify usage terms. The Thirukkural text itself is a public-domain classical work with no copyright restrictions.
